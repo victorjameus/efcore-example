@@ -58,19 +58,19 @@ El proyecto incluye implementaciones de:
 
 ```sql
 SELECT
-        pr.Id,
-        pr.Nombre,
-        pr.Descripcion,
-	    pa.Id,
-        pa.Nombre,
-        st.Cantidad,
-        st.Precio
-    FROM
-        Productos pr
-        INNER JOIN Pasillos pa ON pr.PasilloId = pa.Id
-        INNER JOIN Stocks st ON st.ProductoId = pr.Id
-    ORDER BY
-        pa.Nombre ASC
+	pr.Id,
+	pr.Nombre,
+	pr.Descripcion,
+	pa.Id,
+	pa.Nombre,
+	st.Cantidad,
+	st.Precio
+FROM
+	Productos pr
+	INNER JOIN Pasillos pa ON pr.PasilloId = pa.Id
+	INNER JOIN Stocks st ON st.ProductoId = pr.Id
+ORDER BY
+	pa.Nombre ASC
 ```
 
 ## Comandos útiles
